@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071329">
+<meta name="description" content="PEXAVO High School - العلوم الفيزيائية والكيمياء وفق المنهاج الجزائري.">
+<title>PEXAVO | فضاء الثانوية</title>
+<style>
+:root{--bg:#071329;--panel:#10264a;--panel2:#0d2040;--blue:#5ca9ff;--cyan:#8de4ef;--gold:#edc46a;--text:#f3f7ff;--muted:#b8c9df;--border:rgba(110,174,255,.24)}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Tahoma,sans-serif;background:radial-gradient(circle at top right,#15396c,var(--bg) 65%);color:var(--text);line-height:1.8}a{color:inherit;text-decoration:none}.container{width:min(1100px,92%);margin:auto}
+header{border-bottom:1px solid var(--border);background:rgba(7,19,41,.88);position:sticky;top:0;z-index:10;backdrop-filter:blur(12px)}
+nav{min-height:75px;display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{font-weight:900;color:white;font-size:22px;letter-spacing:1px}.brand small{display:block;color:var(--gold);font-size:10px;letter-spacing:2px}.nav-links{display:flex;align-items:center;gap:20px;flex-wrap:wrap;font-size:14px}.nav-links a:hover{color:var(--cyan)}.language{background:var(--panel);border:1px solid var(--border);color:white;padding:8px;border-radius:9px}
+.hero{text-align:center;padding:65px 0 45px}.eyebrow{color:var(--gold);font-size:13px;font-weight:bold;letter-spacing:2px}h1{font-size:clamp(30px,5vw,48px);margin:12px 0}.hero p{color:var(--muted);max-width:700px;margin:auto}.section-title{margin:30px 0 20px}.section-title h2{margin-bottom:5px}.section-title p{color:var(--muted);margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:linear-gradient(145deg,#15335e,#0d2040);border:1px solid var(--border);border-radius:20px;padding:25px;transition:.25s}.card:hover{transform:translateY(-5px);border-color:var(--blue)}.icon{width:48px;height:48px;display:grid;place-items:center;background:rgba(46,164,255,.15);border-radius:13px;font-size:25px}.card h3{margin:14px 0 5px}.card p{color:var(--muted);font-size:14px}
+.btn{display:inline-block;background:linear-gradient(90deg,#287bd5,#35b5d2);color:white;padding:9px 17px;border-radius:10px;font-weight:bold;margin-top:8px;border:0;cursor:pointer;font-size:14px}.btn:hover{filter:brightness(1.15)}
+.subjects{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin:30px 0}.subject{padding:25px;border-radius:18px;background:var(--panel2);border:1px solid var(--border)}.subject h3{color:var(--cyan)}.features{display:flex;flex-wrap:wrap;gap:9px;margin-top:15px}.tag{background:rgba(92,169,255,.12);border:1px solid var(--border);color:var(--muted);padding:5px 11px;border-radius:20px;font-size:12px}.note{background:rgba(237,196,106,.08);border:1px solid rgba(237,196,106,.25);border-radius:14px;padding:17px;color:var(--muted);margin:35px 0}
+footer{margin-top:65px;border-top:1px solid var(--border);padding:25px 0;text-align:center;color:var(--muted);font-size:13px}
+@media(max-width:750px){.grid,.subjects{grid-template-columns:1fr}nav{flex-wrap:wrap;padding:12px 0}.nav-links{gap:12px}}
+</style>
+</head>
+<body>
+<header><div class="container"><nav>
+<a class="brand" href="index.html">PEXAVO<small>PHYSICS LAB</small></a>
+<div class="nav-links"><a href="index.html" data-nav="home">الرئيسية</a><a href="#years" data-nav="years">السنوات</a><a href="#subjects" data-nav="subjects">المواد</a><a href="library.html" data-nav="library">المكتبة</a></div>
+<select class="language" id="language" aria-label="Language"><option value="ar">العربية</option><option value="fr">Français</option><option value="en">English</option></select>
+</nav></div></header>
+<main>
+<section class="hero container"><div class="eyebrow">PEXAVO HIGH SCHOOL</div><h1 id="heroTitle">فضاء الثانوية</h1><p id="heroDesc">اكتشف العلوم الفيزيائية والكيمياء وفق المنهاج الجزائري، وتعلم خطوة بخطوة من المفاهيم الأساسية إلى حل التمارين والاستعداد للبكالوريا.</p></section>
+<section class="container" id="years"><div class="section-title"><h2 id="yearsTitle">اختر سنتك الدراسية</h2><p id="yearsDesc">ابدأ التعلم من المستوى الذي تدرسه.</p></div>
+<div class="grid">
+<article class="card"><div class="icon">📘</div><h3 id="year1">السنة الأولى ثانوي</h3><p id="desc1">جذع مشترك علوم وتكنولوجيا، مع محتوى مناسب للمستوى الدراسي.</p><a class="btn" href="#subjects" id="btn1">اكتشف الدروس</a></article>
+<article class="card"><div class="icon">📗</div><h3 id="year2">السنة الثانية ثانوي</h3><p id="desc2">دروس وتطبيقات منظمة حسب السنة والشعبة.</p><a class="btn" href="#subjects" id="btn2">اكتشف الدروس</a></article>
+<article class="card"><div class="icon">🎓</div><h3 id="year3">السنة الثالثة ثانوي</h3><p id="desc3">تعلم وتدرب واستعد لشهادة البكالوريا.</p><a class="btn" href="#subjects" id="btn3">اكتشف الدروس</a></article>
+</div></section>
+<section class="container" id="subjects"><div class="section-title"><h2 id="subjectsTitle">المواد التعليمية</h2><p id="subjectsDesc">مساران متكاملان لفهم الظواهر الطبيعية.</p></div>
+<div class="subjects">
+<article class="subject"><div class="icon">⚛️</div><h3 id="physicsTitle">العلوم الفيزيائية</h3><p id="physicsDesc">فهم الحركة والقوى والطاقة والكهرباء والظواهر الفيزيائية.</p><div class="features"><span class="tag" data-tag="lessons">الدروس</span><span class="tag" data-tag="summaries">الملخصات</span><span class="tag" data-tag="exercises">التمارين</span><span class="tag" data-tag="tests">الاختبارات</span></div></article>
+<article class="subject"><div class="icon">🧪</div><h3 id="chemTitle">الكيمياء</h3><p id="chemDesc">دراسة المادة والتحولات الكيميائية والتفاعلات والمحاليل.</p><div class="features"><span class="tag" data-tag="lessons">الدروس</span><span class="tag" data-tag="equations">المعادلات</span><span class="tag" data-tag="applications">التطبيقات</span><span class="tag" data-tag="exercises">التمارين</span></div></article>
+</div></section>
+<section class="container"><div class="section-title"><h2 id="learningTitle">ماذا ستجد في PEXAVO؟</h2></div><div class="grid">
+<article class="card"><div class="icon">📚</div><h3 id="learn1">شرح الدروس</h3><p id="learnDesc1">شرح تدريجي ومنظم للمفاهيم والقوانين.</p></article>
+<article class="card"><div class="icon">✍️</div><h3 id="learn2">تمارين محلولة</h3><p id="learnDesc2">تطبيقات متدرجة مع خطوات الحل.</p></article>
+<article class="card"><div class="icon">📄</div><h3 id="learn3">ملفات PDF</h3><p id="learnDesc3">ملخصات وموارد تعليمية قابلة للتحميل.</p></article>
+</div><div class="note" id="note">ملاحظة: سيتم تنظيم الدروس والتمارين وفق الوثائق الرسمية للمنهاج الجزائري، مع مراعاة اختلاف الشعب والتدرجات السنوية.</div></section>
+</main>
+<footer><div class="container">PEXAVO — Explore Physics. Understand the Universe.<br><span id="footerText">فضاء الثانوية — الجزائر</span></div></footer>
+<script>
+const translations={
+ar:{dir:"rtl",home:"الرئيسية",years:"السنوات",subjects:"المواد",library:"المكتبة",heroTitle:"فضاء الثانوية",heroDesc:"اكتشف العلوم الفيزيائية والكيمياء وفق المنهاج الجزائري، وتعلم خطوة بخطوة من المفاهيم الأساسية إلى حل التمارين والاستعداد للبكالوريا.",yearsTitle:"اختر سنتك الدراسية",yearsDesc:"ابدأ التعلم من المستوى الذي تدرسه.",year1:"السنة الأولى ثانوي",year2:"السنة الثانية ثانوي",year3:"السنة الثالثة ثانوي",desc1:"جذع مشترك علوم وتكنولوجيا، مع محتوى مناسب للمستوى الدراسي.",desc2:"دروس وتطبيقات منظمة حسب السنة والشعبة.",desc3:"تعلم وتدرب واستعد لشهادة البكالوريا.",btn1:"اكتشف الدروس",btn2:"اكتشف الدروس",btn3:"اكتشف الدروس",subjectsTitle:"المواد التعليمية",subjectsDesc:"مساران متكاملان لفهم الظواهر الطبيعية.",physicsTitle:"العلوم الفيزيائية",physicsDesc:"فهم الحركة والقوى والطاقة والكهرباء والظواهر الفيزيائية.",chemTitle:"الكيمياء",chemDesc:"دراسة المادة والتحولات الكيميائية والتفاعلات والمحاليل.",learningTitle:"ماذا ستجد في PEXAVO؟",learn1:"شرح الدروس",learnDesc1:"شرح تدريجي ومنظم للمفاهيم والقوانين.",learn2:"تمارين محلولة",learnDesc2:"تطبيقات متدرجة مع خطوات الحل.",learn3:"ملفات PDF",learnDesc3:"ملخصات وموارد تعليمية قابلة للتحميل.",note:"ملاحظة: سيتم تنظيم الدروس والتمارين وفق الوثائق الرسمية للمنهاج الجزائري، مع مراعاة اختلاف الشعب والتدرجات السنوية.",footerText:"فضاء الثانوية — الجزائر",tags:{lessons:"الدروس",summaries:"الملخصات",exercises:"التمارين",tests:"الاختبارات",equations:"المعادلات",applications:"التطبيقات"}},
+fr:{dir:"ltr",home:"Accueil",years:"Années",subjects:"Matières",library:"Bibliothèque",heroTitle:"Espace Lycée",heroDesc:"Découvrez la physique et la chimie selon le programme algérien, des notions fondamentales à la préparation du baccalauréat.",yearsTitle:"Choisissez votre année",yearsDesc:"Commencez votre apprentissage selon votre niveau.",year1:"1ère année secondaire",year2:"2ème année secondaire",year3:"3ème année secondaire",desc1:"Tronc commun Sciences et Technologie.",desc2:"Cours et applications organisés selon la filière.",desc3:"Cours et préparation au baccalauréat.",btn1:"Découvrir les cours",btn2:"Découvrir les cours",btn3:"Découvrir les cours",subjectsTitle:"Matières",subjectsDesc:"Deux domaines complémentaires.",physicsTitle:"Sciences physiques",physicsDesc:"Mouvement, forces, énergie, électricité et phénomènes physiques.",chemTitle:"Chimie",chemDesc:"Matière, transformations chimiques, réactions et solutions.",learningTitle:"Que trouverez-vous sur PEXAVO ?",learn1:"Cours expliqués",learnDesc1:"Explications progressives des notions et lois.",learn2:"Exercices corrigés",learnDesc2:"Applications progressives avec solutions détaillées.",learn3:"Fichiers PDF",learnDesc3:"Fiches et ressources téléchargeables.",note:"Les cours seront organisés selon les documents officiels du programme algérien et les filières.",footerText:"Espace Lycée — Algérie",tags:{lessons:"Cours",summaries:"Résumés",exercises:"Exercices",tests:"Tests",equations:"Équations",applications:"Applications"}},
+en:{dir:"ltr",home:"Home",years:"Years",subjects:"Subjects",library:"Library",heroTitle:"High School Space",heroDesc:"Explore physics and chemistry through the Algerian curriculum, from basic concepts to exercises and exam preparation.",yearsTitle:"Choose your school year",yearsDesc:"Start learning at your current level.",year1:"First Year of High School",year2:"Second Year of High School",year3:"Third Year of High School",desc1:"Common Science and Technology curriculum.",desc2:"Lessons and applications organized by grade and stream.",desc3:"Lessons and preparation for the Baccalaureate exam.",btn1:"Explore lessons",btn2:"Explore lessons",btn3:"Explore lessons",subjectsTitle:"Learning Subjects",subjectsDesc:"Two complementary scientific fields.",physicsTitle:"Physical Sciences",physicsDesc:"Motion, forces, energy, electricity and physical phenomena.",chemTitle:"Chemistry",chemDesc:"Matter, chemical transformations, reactions and solutions.",learningTitle:"What will you find on PEXAVO?",learn1:"Lesson explanations",learnDesc1:"Progressive explanations of concepts and laws.",learn2:"Solved exercises",learnDesc2:"Progressive applications with step-by-step solutions.",learn3:"PDF files",learnDesc3:"Downloadable summaries and learning resources.",note:"Lessons will follow official Algerian curriculum documents and the relevant study streams.",footerText:"High School Space — Algeria",tags:{lessons:"Lessons",summaries:"Summaries",exercises:"Exercises",tests:"Tests",equations:"Equations",applications:"Applications"}}
+};
+const fields=["heroTitle","heroDesc","yearsTitle","yearsDesc","year1","year2","year3","desc1","desc2","desc3","btn1","btn2","btn3","subjectsTitle","subjectsDesc","physicsTitle","physicsDesc","chemTitle","chemDesc","learningTitle","learn1","learnDesc1","learn2","learnDesc2","learn3","learnDesc3","note","footerText"];
+document.getElementById("language").addEventListener("change",function(){
+ const lang=translations[this.value];document.documentElement.lang=this.value;document.documentElement.dir=lang.dir;
+ fields.forEach(id=>document.getElementById(id).textContent=lang[id]);
+ document.querySelectorAll(".nav-links a").forEach(link=>link.textContent=lang[link.dataset.nav]);
+ document.querySelectorAll("[data-tag]").forEach(tag=>tag.textContent=lang.tags[tag.dataset.tag]);
+});
+</script>
+</body>
+</html>
